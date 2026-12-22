@@ -20,6 +20,11 @@ Test login: `admin` / `admin123`
 
 ## Screenshots
 
+### Login
 ![Login](login.png)
+
+### Main screen
 ![Main](main.png.webp)
+
+### Database
 ![Database](database.png)
