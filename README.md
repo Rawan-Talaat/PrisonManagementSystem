@@ -20,4 +20,4 @@ Test login: `admin` / `admin123`
 ## Screenshots
 
 ![Login](login.png)
-![Main](main.png)
+![Main](main.png.webp)
